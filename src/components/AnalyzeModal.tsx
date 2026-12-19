@@ -33,17 +33,44 @@ export function AnalyzeModal({
       setError('Iltimos, JPEG, PNG yoki WebP formatidagi surat tanlang.');
       return;
     }
-    if (file.size > 8 * 1024 * 1024) {
-      setError('Surat hajmi 8 MB dan oshmasligi kerak.');
+    if (file.size > 15 * 1024 * 1024) {
+      setError('Surat hajmi 15 MB dan oshmasligi kerak.');
       return;
     }
     setError(null);
-    setMimeType(file.type);
+
     const reader = new FileReader();
     reader.onload = () => {
-      if (typeof reader.result === 'string') {
-        setPreviewUrl(reader.result);
-      }
+      if (typeof reader.result !== 'string') return;
+      const originalDataUrl = reader.result;
+      const img = new Image();
+      img.onload = () => {
+        const maxDim = 1280;
+        let { width, height } = img;
+        if (width > maxDim || height > maxDim) {
+          const ratio = Math.min(maxDim / width, maxDim / height);
+          width = Math.round(width * ratio);
+          height = Math.round(height * ratio);
+        }
+        const canvas = document.createElement('canvas');
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) {
+          setMimeType(file.type);
+          setPreviewUrl(originalDataUrl);
+          return;
+        }
+        ctx.drawImage(img, 0, 0, width, height);
+        const compressedUrl = canvas.toDataURL('image/jpeg', 0.82);
+        setMimeType('image/jpeg');
+        setPreviewUrl(compressedUrl);
+      };
+      img.onerror = () => {
+        setMimeType(file.type);
+        setPreviewUrl(originalDataUrl);
+      };
+      img.src = originalDataUrl;
     };
     reader.readAsDataURL(file);
   };
