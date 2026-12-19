@@ -1,0 +1,6 @@
+{
+  "name": "Bog‘ Ustasi AI",
+  "description": "Daraxt parvarishi, butash va payvandlash bo‘yicha bosqichma-bosqich aqlli yordamchi — mobil ilova va Telegram mini-ilova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

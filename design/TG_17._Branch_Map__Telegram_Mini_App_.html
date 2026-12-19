@@ -1,0 +1,207 @@
+<!DOCTYPE html><html lang="uz"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bog‘ Ustasi AI — Telegram Shoxlar Xaritasi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="03d33278dd0b49af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#176B45',
+        'leaf-green': '#42A66C',
+        'pale-mint': '#EAF5EE',
+        'warm-off-white': '#F7F8F4',
+        'dark-text': '#17231C',
+        'secondary-text': '#68756C',
+        'amber-warning': '#E6A23C',
+        'branch-yellow': '#F4C84A',
+        'pruning-red': '#E05252',
+        'neutral-border': '#E2E8E2',
+        'light-primary': '#176B45',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EAF5EE',
+        'light-on-primary-container': '#17231C',
+        'light-secondary': '#42A66C',
+        'light-on-secondary': '#2D2D2D',
+        'light-secondary-container': '#90F4B3',
+        'light-on-secondary-container': '#005131',
+        'light-warning': '#E6A23C',
+        'light-on-warning': '#17231C',
+        'light-warning-container': '#FEF6E6',
+        'light-on-warning-container': '#5C3D0A',
+        'light-review': '#F4C84A',
+        'light-on-review': '#17231C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDECEC',
+        'light-on-error-container': '#8C1D18',
+        'light-background': '#F7F8F4',
+        'light-on-background': '#17231C',
+        'light-surface': '#F7F8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F0',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E7E9E5',
+        'light-on-surface': '#17231C',
+        'light-on-surface-variant': '#68756C',
+        'light-outline': '#68756C',
+        'light-outline-variant': '#E2E8E2',
+        'dark-primary': '#88D7A8',
+        'dark-on-primary': '#003921',
+        'dark-primary-container': '#176B45',
+        'dark-on-primary-container': '#EAF5EE',
+        'dark-secondary': '#77DA9B',
+        'dark-on-secondary': '#00391D',
+        'dark-secondary-container': '#005232',
+        'dark-on-secondary-container': '#A8FFC4',
+        'dark-warning': '#F4C84A',
+        'dark-on-warning': '#2B1D04',
+        'dark-warning-container': '#473008',
+        'dark-on-warning-container': '#FDE6B0',
+        'dark-review': '#F4C84A',
+        'dark-on-review': '#2B1D04',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3DF',
+        'dark-surface': '#111412',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-on-surface': '#E2E3DF',
+        'dark-on-surface-variant': '#BFC9C0',
+        'dark-outline': '#89938B',
+        'dark-outline-variant': '#3F4942',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press-feedback': '160ms',
+        'tab-switch': '200ms',
+        'sheet-enter': '220ms',
+      },
+      transitionDelay: {
+        'press-feedback': '0ms',
+        'tab-switch': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-feedback': 'ease-out',
+        'tab-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface pb-24">
+    <!-- Telegram WebApp Back Header -->
+    <header class="px-lg py-md flex items-center justify-between bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <a href="../tg-07-home-dashboard/TelegramHome.html" class="inline-flex items-center gap-xs min-h-[40px] text-light-primary font-body text-label-lg">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+        <span data-design-text-token="label-lg">Orqaga</span>
+      </a>
+      <div class="text-center">
+        <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Butash tahlili</span>
+        <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Oq shaftoli · mini-ilova</span>
+      </div>
+      <span class="inline-flex items-center px-sm py-xs rounded-full bg-light-primary-container text-light-primary font-body text-label-sm" data-design-text-token="label-sm">Tayyor</span>
+    </header>
+
+    <main class="flex flex-col gap-md px-lg pt-md">
+      <!-- Tree Photo + SVG Overlay -->
+      <section class="relative rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+        <div class="relative w-full h-80">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCAj97HhMshcb-XCEEFNFR_K4moGFGNBvAlNxj5RmmYB3uFMLQ8pyreeir8yQTX8WDY9eq0eeNdlyqeiUxh04v35PgYCWnjno6XApGer93TH00LN-7_uFhtqq9zuf_JD9UcPgCtPh1McZawe3z_1aDpfgG9tfAh36EZFRAPFTpJs9lTXeYuqXSdmzAVRBpvQXWvMIVUewCOj50BSFe9pRQQ0Rg7fsrxtx6owMgiQTFYYsmXrdJy1IAoq2rOWA" alt="Shoxlar belgilangan shaftoli daraxti" class="w-full h-full object-cover" data-stitch-original-src="a1610c84eecf5a16===../../images/peach_tree_pruning.jpg">
+          <svg viewBox="0 0 360 320" class="absolute inset-0 w-full h-full pointer-events-none" aria-label="Shox belgilari">
+            <path d="M180 240 C160 190, 115 150, 72 115" fill="none" stroke="#42A66C" stroke-width="5" stroke-linecap="round" opacity="0.9"></path>
+            <path d="M182 235 C210 185, 255 145, 298 110" fill="none" stroke="#42A66C" stroke-width="5" stroke-linecap="round" opacity="0.9"></path>
+            <path d="M178 190 C165 155, 150 120, 142 82" fill="none" stroke="#F4C84A" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 5" opacity="0.95"></path>
+            <path d="M210 175 C192 150, 168 130, 138 122" fill="none" stroke="#E05252" stroke-width="6" stroke-linecap="round"></path>
+            <circle cx="174" cy="146" r="13" fill="#E05252" fill-opacity="0.22" stroke="#E05252" stroke-width="2"></circle>
+            <circle cx="174" cy="146" r="4.5" fill="#E05252"></circle>
+          </svg>
+        </div>
+        <div class="px-md py-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between text-label-sm">
+          <span class="inline-flex items-center gap-xs text-light-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-leaf-green"></span> Saqlash</span>
+          <span class="inline-flex items-center gap-xs text-light-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-branch-yellow"></span> Tekshirish</span>
+          <span class="inline-flex items-center gap-xs text-light-on-surface font-semibold"><span class="w-2.5 h-2.5 rounded-full bg-pruning-red"></span> 1-shox</span>
+        </div>
+      </section>
+
+      <!-- Concise Single-Branch Card -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-lg flex flex-col gap-sm">
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-light-error-container text-light-on-error-container font-body text-label-sm" data-design-text-token="label-sm">
+            Birinchi bo‘lib ko‘rib chiqing
+          </span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">#B-01</span>
+        </div>
+        <h1 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Ikki shox bir-biriga ishqalanmoqda</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Bu faqat taxminiy AI tahlili. Agar shox ko‘rinishi yetarli bo‘lmasa, boshqa tomondan surat yuklang.
+        </p>
+      </section>
+    </main>
+
+    <!-- Telegram Native MainButton Style Footer -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-light-surface-container-lowest border-t border-light-outline-variant p-md z-30 flex items-center gap-sm">
+      <a href="../tg-07-home-dashboard/TelegramHome.html" class="flex-1 inline-flex items-center justify-center min-h-[48px] rounded bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">
+        Ko‘rib chiqdim
+      </a>
+    </div>
+  </div>
+
+
+</body></html>

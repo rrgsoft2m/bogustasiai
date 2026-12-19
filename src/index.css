@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-green: #176b45;
+  --color-leaf-green: #42a66c;
+  --color-pale-mint: #eaf5ee;
+  --color-warm-off-white: #f7f8f4;
+  --color-dark-text: #17231c;
+  --color-secondary-text: #68756c;
+  --color-amber-warning: #e6a23c;
+  --color-branch-yellow: #f4c84a;
+  --color-pruning-red: #e05252;
+  --color-neutral-border: #e2e8e2;
+
+  --color-primary: #176b45;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #eaf5ee;
+  --color-on-primary-container: #17231c;
+  --color-secondary: #42a66c;
+  --color-secondary-container: #d8f2e2;
+  --color-on-secondary-container: #005131;
+  --color-warning: #e6a23c;
+  --color-warning-container: #fef6e6;
+  --color-on-warning-container: #5c3d0a;
+  --color-review: #f4c84a;
+  --color-error: #ba1a1a;
+  --color-error-container: #fdecec;
+  --color-on-error-container: #8c1d18;
+
+  --color-background: #f7f8f4;
+  --color-surface: #f7f8f4;
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #f3f4f0;
+  --color-surface-container: #edeeea;
+  --color-surface-high: #e7e9e5;
+  --color-on-surface: #17231c;
+  --color-on-surface-variant: #5e6b62;
+  --color-outline: #68756c;
+  --color-outline-variant: #e2e8e2;
+
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-headline: "Manrope", system-ui, sans-serif;
+  --font-body: "Public Sans", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-enter {
+  animation: sheetSlideUp 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes fadeInFast {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInFast 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

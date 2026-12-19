@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="uz"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bog‘ Ustasi AI — Xush kelibsiz</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="03d33278dd0b49af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#176B45',
+        'leaf-green': '#42A66C',
+        'pale-mint': '#EAF5EE',
+        'warm-off-white': '#F7F8F4',
+        'dark-text': '#17231C',
+        'secondary-text': '#68756C',
+        'amber-warning': '#E6A23C',
+        'branch-yellow': '#F4C84A',
+        'pruning-red': '#E05252',
+        'neutral-border': '#E2E8E2',
+        'light-primary': '#176B45',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EAF5EE',
+        'light-on-primary-container': '#17231C',
+        'light-secondary': '#42A66C',
+        'light-on-secondary': '#2D2D2D',
+        'light-secondary-container': '#90F4B3',
+        'light-on-secondary-container': '#005131',
+        'light-warning': '#E6A23C',
+        'light-on-warning': '#17231C',
+        'light-warning-container': '#FEF6E6',
+        'light-on-warning-container': '#5C3D0A',
+        'light-review': '#F4C84A',
+        'light-on-review': '#17231C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FDECEC',
+        'light-on-error-container': '#8C1D18',
+        'light-background': '#F7F8F4',
+        'light-on-background': '#17231C',
+        'light-surface': '#F7F8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F0',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E7E9E5',
+        'light-on-surface': '#17231C',
+        'light-on-surface-variant': '#68756C',
+        'light-outline': '#68756C',
+        'light-outline-variant': '#E2E8E2',
+        'dark-primary': '#88D7A8',
+        'dark-on-primary': '#003921',
+        'dark-primary-container': '#176B45',
+        'dark-on-primary-container': '#EAF5EE',
+        'dark-secondary': '#77DA9B',
+        'dark-on-secondary': '#00391D',
+        'dark-secondary-container': '#005232',
+        'dark-on-secondary-container': '#A8FFC4',
+        'dark-warning': '#F4C84A',
+        'dark-on-warning': '#2B1D04',
+        'dark-warning-container': '#473008',
+        'dark-on-warning-container': '#FDE6B0',
+        'dark-review': '#F4C84A',
+        'dark-on-review': '#2B1D04',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3DF',
+        'dark-surface': '#111412',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-on-surface': '#E2E3DF',
+        'dark-on-surface-variant': '#BFC9C0',
+        'dark-outline': '#89938B',
+        'dark-outline-variant': '#3F4942',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'press-feedback': '160ms',
+        'tab-switch': '200ms',
+        'sheet-enter': '220ms',
+      },
+      transitionDelay: {
+        'press-feedback': '0ms',
+        'tab-switch': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-feedback': 'ease-out',
+        'tab-switch': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between max-w-md mx-auto bg-light-surface px-lg py-xl">
+    <!-- Top Brand Header -->
+    <header class="flex items-center justify-between pt-sm pb-md">
+      <div class="flex items-center gap-sm">
+        <div class="w-10 h-10 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary shadow-sm">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22v-7"></path>
+            <path d="M17 14c2.5 0 4-1.8 4-4 0-1.9-1.3-3.5-3-3.9-.4-2.3-2.4-4.1-4.9-4.1-2 0-3.8 1.2-4.5 3C6.1 5.2 4 7.3 4 10c0 2.2 1.8 4 4 4h9Z"></path>
+            <circle cx="12" cy="8.5" r="1.2" fill="currentColor"></circle>
+          </svg>
+        </div>
+        <div>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Bog‘ Ustasi AI</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Daraxt parvarishida aqlli yordamchi</span>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm" data-design-text-token="label-sm">O‘zbekcha</span>
+    </header>
+
+    <!-- Hero Visual & Headline -->
+    <main class="flex flex-col gap-xl my-auto py-md">
+      <div class="relative rounded-lg overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQ51EPXdWnPtzTAyahmkqF8P94X64LTefpgXBF0u0KQPKSNXxaa0IBdu8WPqxz4Ddw35pb6YaQdGZ-0kBNDiLMp83N36Q05OCly5Mon5fFCsgR-IDpeBVoJJvy4rzzD2mZDqcedCmc3LZ-YYFWcegUfUbjgTj-_lUGqcE6MH4mXjDrUatUn4tT2fXnyaOhCHLiFZT7pvN59D0FbPI7HbPmD4t5pZolvFg_tSvOUzNwkVGbTc0QnoCk-1el7A" alt="Quyoshli bog‘dagi sog‘lom shaftoli daraxti" class="w-full h-52 object-cover" data-stitch-original-src="035d0a89a51ae5b0===../../images/orchard_peach_hero.jpg">
+        <div class="p-lg bg-light-surface-container-lowest">
+          <h1 class="font-headline text-display-lg-mobile text-light-on-surface text-balance mb-sm" data-design-text-token="display-lg-mobile">
+            Daraxtingizga to‘g‘ri parvarish qiling
+          </h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Ortiqcha kesishning oldini oling. Surat orqali avval qaysi bitta shoxni ko‘rib chiqish kerakligini bosqichma-bosqich aniqlang.
+          </p>
+        </div>
+      </div>
+
+      <!-- Three Concise Benefit Cards -->
+      <section aria-label="Asosiy imkoniyatlar" class="flex flex-col gap-md">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-lg flex items-center gap-md shadow-sm">
+          <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="3"></circle><path d="M8.12 8.12 12 12"></path><path d="M20 4 8.12 15.88"></path><circle cx="6" cy="18" r="3"></circle><path d="M14.8 14.8 20 20"></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Butashni rejalashtiring</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bir vaqtda faqat bitta asosiy shoxni ko‘rib chiqing</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-lg flex items-center gap-md shadow-sm">
+          <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="6" x2="6" y1="3" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Payvand uchun mos shoxni toping</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Nav mosligi va yorug‘lik sharoitini baholang</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-lg flex items-center gap-md shadow-sm">
+          <div class="w-10 h-10 rounded bg-light-primary-container text-light-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line><path d="m9 16 2 2 4-4"></path>
+            </svg>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Keyingi parvarishni kuzating</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Oldin va keyin suratlarini solishtirib boring</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom CTAs -->
+    <footer class="flex flex-col gap-sm pt-lg">
+      <a href="../07-home-dashboard/HomeDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-sm min-h-[48px] px-xl py-md rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-transform duration-press-feedback ease-press-feedback active:scale-[0.98] hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span data-design-text-token="label-lg">Boshlash</span>
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+      </a>
+      <a href="../07-home-dashboard/HomeDashboard.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="w-full inline-flex items-center justify-center min-h-[44px] px-lg py-sm rounded bg-transparent text-light-primary font-body text-label-lg transition-colors duration-press-feedback ease-press-feedback hover:bg-light-primary-container">
+        <span data-design-text-token="label-lg">Keyinroq</span>
+      </a>
+    </footer>
+  </div>
+
+
+</body></html>
